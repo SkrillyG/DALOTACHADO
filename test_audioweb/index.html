@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DALOTACHADO</title>
+
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/0d05b06cc1.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <main class="container">
+    <h1 class="glitch" data-text="DALOTACHADO">DALOTACHADO</h1>
+
+    <div class="center-content">
+      <img src="img/portada.jpeg" alt="image/portada" class="portada">
+
+      <!-- Lista de canciones -->
+      <div class="track-list">
+
+        <div class="track">
+          <span class="track-title">Culpable</span>
+          <button class="play-btn" data-audio="sound1">▶</button>
+          <div class="track-progress">
+            <div class="track-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="track">
+          <span class="track-title">Mal Hábito</span>
+          <button class="play-btn" data-audio="sound2">▶</button>
+          <div class="track-progress">
+            <div class="track-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="track">
+          <span class="track-title">Perdón</span>
+          <button class="play-btn" data-audio="sound3">▶</button>
+          <div class="track-progress">
+            <div class="track-progress-bar"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="volume-wrapper">
+        <span class="volume-label">VOL</span>
+        <input
+          type="range"
+          id="volumeControl"
+          min="0"
+          max="1"
+          step="0.01"
+          value="0.7"
+        >
+      </div>
+    </div>
+
+    <!-- BOTONES EXTERNOS -->
+    <div class="platform-links">
+      <button id="spotify">
+        <i class="fa-brands fa-spotify"></i> Spotify</button>
+      <button id="soundcloud"><i class="fa-brands fa-soundcloud"></i> SoundCloud</button>
+      <button id="youtube"><i class="fa-brands fa-youtube"></i> YouTube</button>
+    </div>
+
+  </main>
+
+  <div class="backgrounds">
+    <img src="img/1.jpeg" alt="Background 1">
+    <img src="img/2.jpeg" alt="Background 2">
+    <img src="img/3.jpeg" alt="Background 3">
+  </div>
+
+  <div class="noise"></div>
+
+  <!-- Audios -->
+  <audio id="sound1" src="sounds/sound1.mp3" preload="metadata"></audio>
+  <audio id="sound2" src="sounds/sound2.mp3" preload="metadata"></audio>
+  <audio id="sound3" src="sounds/sound3.mp3" preload="metadata"></audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
